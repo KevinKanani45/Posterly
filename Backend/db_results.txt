@@ -1,0 +1,20 @@
+--- Searching all databases for Users table ---
+- Database [postgres] does not have "Users" table.
+- Database [student_db] does not have "Users" table.
+- Database [course_managment] does not have "Users" table.
+- Database [jewelry_store_db] does not have "Users" table.
+- Database [sequelize_db] has "Users" table with 4 records.
+- Database [migration_db] has "Users" table with 1 records.
+- Database [seeder_db] has "Users" table with 3 records.
+- Database [hooks_db] does not have "Users" table.
+- Database [pms_db] has "Users" table with 8 records.
+- Database [h] has "Users" table with 8 records.
+- Database [Diamond_Bidding_db] does not have "Users" table.
+- Database [taskhive_db] does not have "Users" table.
+- Database [finance_manager_app_db] does not have "Users" table.
+- Database [finance_manager_db] does not have "Users" table.
+- Database [LMS_db] does not have "Users" table.
+- Database [product_catalog] does not have "Users" table.
+- Database [kevin_db] does not have "Users" table.
+- Database [Posterly_db] has "Users" table with 7 records.
+---------------------------------------------

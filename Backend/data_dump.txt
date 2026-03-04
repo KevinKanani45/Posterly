@@ -1,0 +1,733 @@
+Connected to DB
+--- Users ---
+[
+  {
+    "id": "b60f0ac4-d830-4e4f-b307-8fb8afec5139",
+    "email": "kevin123@gmail.com",
+    "password": "$2b$10$1hhnllRPYbCgc71PHNPd1uXc2xro9R0R5L61JrOBSvsCjJnythW9m",
+    "name": "kevin",
+    "role": "user",
+    "createdAt": "2026-02-25T09:17:48.517Z",
+    "updatedAt": "2026-02-25T09:17:48.517Z",
+    "status": "active",
+    "lastLogin": null
+  },
+  {
+    "id": "199cd014-1541-4f03-8a0b-d1f243376e96",
+    "email": "test@example.com",
+    "password": "$2b$10$Sp4kb7.flVOcUXd9u3Ss7uBXm.nbSwwQtnG6I7NsuHozlt2w102nK",
+    "name": "Test",
+    "role": "user",
+    "createdAt": "2026-02-25T11:03:15.362Z",
+    "updatedAt": "2026-02-25T11:03:15.362Z",
+    "status": "active",
+    "lastLogin": null
+  },
+  {
+    "id": "52c29cbf-0789-4f68-a79a-2ebe4485ba6c",
+    "email": "admin@posterly.com",
+    "password": "$2b$10$e6nZQ2DmTMfywqFmkqsbi.Oa82li114PMvRYOtZ9.aK4faM/6gQFS",
+    "name": "Posterly Admin",
+    "role": "admin",
+    "createdAt": "2026-02-25T11:09:31.308Z",
+    "updatedAt": "2026-02-25T11:09:31.308Z",
+    "status": "active",
+    "lastLogin": null
+  },
+  {
+    "id": "3a5df781-b5fd-48ed-a379-9dd1e5aca29d",
+    "email": "test_user_1772097485955@example.com",
+    "password": "$2b$10$EiZ.tSTs2G655aW7/ORkT.1Loji3mSYhmIKi1S0fHuIs3vmkxAW0K",
+    "name": "Test Setup",
+    "role": "user",
+    "createdAt": "2026-02-26T09:18:06.436Z",
+    "updatedAt": "2026-02-26T09:25:45.166Z",
+    "status": "suspended",
+    "lastLogin": null
+  },
+  {
+    "id": "2ab09839-94aa-48ba-8488-3f1e9c87c0ba",
+    "email": "test_user_1772097371445@example.com",
+    "password": "$2b$10$9DteGeNjU/SvlL0RCQ2EDuNg8H961eOCqJNSqOm0qIjLsYZNh2hSa",
+    "name": "Test Setup",
+    "role": "user",
+    "createdAt": "2026-02-26T09:16:11.793Z",
+    "updatedAt": "2026-02-26T09:25:50.523Z",
+    "status": "suspended",
+    "lastLogin": null
+  }
+]
+--- Posters ---
+[
+  {
+    "id": "2f9a71f2-1826-4a25-b3a3-febbdfeb2212",
+    "userId": "3a5df781-b5fd-48ed-a379-9dd1e5aca29d",
+    "title": "Coffee Shop Test Poster",
+    "prompt": null,
+    "templateId": null,
+    "imageUrl": null,
+    "posterData": null,
+    "status": "completed",
+    "createdAt": "2026-02-26T09:18:27.371Z",
+    "updatedAt": "2026-02-26T09:18:27.371Z",
+    "businessName": "Coffee Shop Test",
+    "offerTitle": "Buy 1 Get 1 Free",
+    "description": "Enjoy our fresh roasted coffee.",
+    "cta": "Visit Us",
+    "brandColor": "#ff0000",
+    "layoutJson": {
+      "colors": {
+        "text": "#F5EFE6",
+        "primary": "#FF0000",
+        "secondary": "#F5EFE6",
+        "background": "#3C2A21"
+      },
+      "elements": [
+        {
+          "size": {
+            "width": 920,
+            "height": 40
+          },
+          "type": "text",
+          "style": {
+            "color": "#F5EFE6",
+            "fontSize": 36,
+            "textAlign": "center",
+            "fontWeight": "normal"
+          },
+          "content": "Coffee Shop Test",
+          "position": {
+            "x": 80,
+            "y": 70
+          }
+        },
+        {
+          "size": {
+            "width": 920,
+            "height": 80
+          },
+          "type": "text",
+          "style": {
+            "color": "#FF0000",
+            "fontSize": 80,
+            "textAlign": "center",
+            "fontWeight": "bold"
+          },
+          "content": "Buy 1 Get 1 Free!",
+          "position": {
+            "x": 80,
+            "y": 150
+          }
+        },
+        {
+          "size": {
+            "width": 1080,
+            "height": 750
+          },
+          "type": "image",
+          "style": {
+            "prompt": "A high-definition, inviting close-up photograph of a steaming latte with intricate heart-shaped latte art, set on a rustic wooden table. Soft, warm natural light spills from a window, creating a cozy and slightly blurred background of a modern coffee shop interior. Rich brown and creamy white tones dominate. Professional food photography style, shallow depth of field."
+          },
+          "content": "https://pollinations.ai/p/A%20highdefinition%20inviting%20closeup%20photograph%20of%20a%20steaming%20latte%20with%20intricate%20heartshaped%20latte%20art%20set%20on%20a%20rustic%20wooden%20table%20Soft%20warm%20natural%20light%20spills%20from%20a%20window%20creating%20a%20cozy%20and%20slightly%20blurred%20background%20of%20a%20modern%20coffee%20shop%20interior%20Rich%20brown%20and%20creamy%20white%20tones%20dominate%20Professional%20food%20photography%20style%20shallow%20depth%20of%20field?width=1024&height=1024&nologo=true&enhance=true",
+          "position": {
+            "x": 0,
+            "y": 300
+          }
+        },
+        {
+          "size": {
+            "width": 920,
+            "height": 30
+          },
+          "type": "text",
+          "style": {
+            "color": "#F5EFE6",
+            "fontSize": 30,
+            "textAlign": "center"
+          },
+          "content": "Enjoy our fresh roasted coffee.",
+          "position": {
+            "x": 80,
+            "y": 1100
+          }
+        },
+        {
+          "size": {
+            "width": 920,
+            "height": 50
+          },
+          "type": "text",
+          "style": {
+            "color": "#FF0000",
+            "fontSize": 56,
+            "textAlign": "center",
+            "fontWeight": "bold"
+          },
+          "content": "Visit Us Today!",
+          "position": {
+            "x": 80,
+            "y": 1200
+          }
+        }
+      ],
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "templateId": "coffee_shop_promo"
+    },
+    "thumbnailUrl": "/uploads/posters/3a5df781-b5fd-48ed-a379-9dd1e5aca29d/2f9a71f2-1826-4a25-b3a3-febbdfeb2212_thumb.png",
+    "fileUrl": "/uploads/posters/3a5df781-b5fd-48ed-a379-9dd1e5aca29d/2f9a71f2-1826-4a25-b3a3-febbdfeb2212_full.png"
+  },
+  {
+    "id": "11eab474-daeb-466b-95f7-c9fd2bcf0965",
+    "userId": "b60f0ac4-d830-4e4f-b307-8fb8afec5139",
+    "title": "food shop Poster",
+    "prompt": null,
+    "templateId": null,
+    "imageUrl": null,
+    "posterData": null,
+    "status": "completed",
+    "createdAt": "2026-02-26T09:28:29.246Z",
+    "updatedAt": "2026-02-26T09:28:29.246Z",
+    "businessName": "food shop",
+    "offerTitle": "50% flat discount on all item",
+    "description": "amazing offer of till now",
+    "cta": "fast visit",
+    "brandColor": "#000000",
+    "layoutJson": {
+      "colors": {
+        "text": "#FFFFFF",
+        "primary": "#FF0000",
+        "secondary": "#F0F0F0",
+        "background": "#000000"
+      },
+      "elements": [
+        {
+          "size": {
+            "width": 1080,
+            "height": 1350
+          },
+          "type": "image",
+          "style": {
+            "prompt": "A vibrant, mouth-watering flat lay photograph of various gourmet street food dishes artfully arranged on a dark, rustic wooden table. The scene is bathed in warm, soft natural light, highlighting the rich textures and vibrant colors of the food. Include steaming tacos, a juicy gourmet burger, crispy artisan pizza slices, and a fresh, colorful salad. The background is softly blurred to keep focus on the food. DSLR photography style, highly detailed, appetizing. Apply a subtle dark gradient overlay at the top and bottom edges of the image to enhance text readability."
+          },
+          "content": "https://pollinations.ai/p/A%20vibrant%20mouthwatering%20flat%20lay%20photograph%20of%20various%20gourmet%20street%20food%20dishes%20artfully%20arranged%20on%20a%20dark%20rustic%20wooden%20table%20The%20scene%20is%20bathed%20in%20warm%20soft%20natural%20light%20highlighting%20the%20rich%20textures%20and%20vibrant%20colors%20of%20the%20food%20Include%20steaming%20tacos%20a%20juicy%20gourmet%20burger%20crispy%20artisan%20pizza%20slices%20and%20a%20fresh%20colorful%20salad%20The%20background%20is%20softly%20blurred%20to%20keep%20focus%20on%20the%20food%20DSLR%20photography%20style%20highly%20detailed%20appetizing%20Apply%20a%20subtle%20dark%20gradient%20overlay%20at%20the%20top%20and%20bottom%20edges%20of%20the%20image%20to%20enhance%20text%20readability?width=1024&height=1024&nologo=true&enhance=true",
+          "position": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        {
+          "size": {
+            "width": 400,
+            "height": 60
+          },
+          "type": "text",
+          "style": {
+            "color": "#FFFFFF",
+            "fontSize": 48,
+            "fontWeight": "bold"
+          },
+          "content": "Food Shop",
+          "position": {
+            "x": 60,
+            "y": 80
+          }
+        },
+        {
+          "size": {
+            "width": 960,
+            "height": 120
+          },
+          "type": "text",
+          "style": {
+            "color": "#FF0000",
+            "fontSize": 100,
+            "textAlign": "center",
+            "fontWeight": "extrabold",
+            "lineHeight": 1.1
+          },
+          "content": "50% FLAT DISCOUNT",
+          "position": {
+            "x": 60,
+            "y": 420
+          }
+        },
+        {
+          "size": {
+            "width": 960,
+            "height": 60
+          },
+          "type": "text",
+          "style": {
+            "color": "#F0F0F0",
+            "fontSize": 48,
+            "textAlign": "center",
+            "fontWeight": "medium"
+          },
+          "content": "Amazing offer till now!",
+          "position": {
+            "x": 60,
+            "y": 550
+          }
+        },
+        {
+          "size": {
+            "width": 680,
+            "height": 100
+          },
+          "type": "text",
+          "style": {
+            "color": "#FFFFFF",
+            "padding": 20,
+            "fontSize": 72,
+            "textAlign": "center",
+            "fontWeight": "bold",
+            "borderRadius": 15,
+            "verticalAlign": "middle",
+            "backgroundColor": "#000000"
+          },
+          "content": "FAST VISIT",
+          "position": {
+            "x": 200,
+            "y": 1000
+          }
+        }
+      ],
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "templateId": "foodshop-discount-poster-v1"
+    },
+    "thumbnailUrl": "/uploads/posters/b60f0ac4-d830-4e4f-b307-8fb8afec5139/11eab474-daeb-466b-95f7-c9fd2bcf0965_thumb.png",
+    "fileUrl": "/uploads/posters/b60f0ac4-d830-4e4f-b307-8fb8afec5139/11eab474-daeb-466b-95f7-c9fd2bcf0965_full.png"
+  },
+  {
+    "id": "715b1573-4490-4ab6-b31e-bda2f361d872",
+    "userId": "b60f0ac4-d830-4e4f-b307-8fb8afec5139",
+    "title": "ganesh food shop Poster",
+    "prompt": null,
+    "templateId": "a58f3adf-b9d4-422e-9abe-1903b3a6cf83",
+    "imageUrl": null,
+    "posterData": null,
+    "status": "completed",
+    "createdAt": "2026-02-26T11:43:16.149Z",
+    "updatedAt": "2026-02-26T11:43:16.149Z",
+    "businessName": "ganesh food shop",
+    "offerTitle": "50% flat discount on all item",
+    "description": "on shop 1st aniversary we provide flat 50% discount on all items",
+    "cta": "visit now",
+    "brandColor": "#FF0000",
+    "layoutJson": {
+      "colors": {
+        "text": "#FFFFFF",
+        "primary": "#FF0000",
+        "secondary": "#FFD700",
+        "background": "#1A0000"
+      },
+      "elements": [
+        {
+          "size": {
+            "width": 1080,
+            "height": 1350
+          },
+          "type": "image",
+          "style": {
+            "prompt": "A vibrant, festive Indian food market scene celebrating an anniversary. Feature a variety of colorful traditional Indian sweets (like ladoo, jalebi) and savory dishes (like samosas, chaat), fresh fruits, and garlands. Soft bokeh lights in the background create a warm and inviting atmosphere under golden hour lighting. The image should be slightly diffused and have a subtle dark overlay to ensure text readability, ultra-realistic, high detail, cinematic quality."
+          },
+          "content": "https://pollinations.ai/p/A%20vibrant%20festive%20Indian%20food%20market%20scene%20celebrating%20an%20anniversary%20Feature%20a%20variety%20of%20colorful%20traditional%20Indian%20sweets%20like%20ladoo%20jalebi%20and%20savory%20dishes%20like%20samosas%20chaat%20fresh%20fruits%20and%20garlands%20Soft%20bokeh%20lights%20in%20the%20background%20create%20a%20warm%20and%20inviting%20atmosphere%20under%20golden%20hour%20lighting%20The%20image%20should%20be%20slightly%20diffused%20and%20have%20a%20subtle%20dark%20overlay%20to%20ensure%20text%20readability%20ultrarealistic%20high%20detail%20cinematic%20quality?width=1024&height=1024&nologo=true&enhance=true",
+          "position": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        {
+          "size": {
+            "width": 880,
+            "height": 80
+          },
+          "type": "text",
+          "style": {
+            "color": "#FFFFFF",
+            "fontSize": 64,
+            "textAlign": "left",
+            "fontWeight": "bold",
+            "textShadow": "2px 2px 4px rgba(0,0,0,0.7)"
+          },
+          "content": "Ganesh Food Shop",
+          "position": {
+            "x": 100,
+            "y": 100
+          }
+        },
+        {
+          "size": {
+            "width": 900,
+            "height": 120
+          },
+          "type": "text",
+          "style": {
+            "color": "#FFD700",
+            "fontSize": 120,
+            "textAlign": "center",
+            "fontWeight": "extrabold",
+            "textShadow": "3px 3px 6px rgba(0,0,0,0.8)"
+          },
+          "content": "FLAT 50% DISCOUNT",
+          "position": {
+            "x": 90,
+            "y": 450
+          }
+        },
+        {
+          "size": {
+            "width": 900,
+            "height": 60
+          },
+          "type": "text",
+          "style": {
+            "color": "#FFFFFF",
+            "fontSize": 50,
+            "textAlign": "center",
+            "fontWeight": "bold",
+            "textShadow": "2px 2px 4px rgba(0,0,0,0.7)"
+          },
+          "content": "ON OUR 1ST ANNIVERSARY!",
+          "position": {
+            "x": 90,
+            "y": 600
+          }
+        },
+        {
+          "size": {
+            "width": 900,
+            "height": 50
+          },
+          "type": "text",
+          "style": {
+            "color": "#FFFFFF",
+            "fontSize": 40,
+            "textAlign": "center",
+            "fontWeight": "medium",
+            "textShadow": "1px 1px 3px rgba(0,0,0,0.6)"
+          },
+          "content": "ON ALL ITEMS!",
+          "position": {
+            "x": 90,
+            "y": 670
+          }
+        },
+        {
+          "size": {
+            "width": 350,
+            "height": 100
+          },
+          "type": "shape",
+          "style": {
+            "borderRadius": 20,
+            "backgroundColor": "#FF0000"
+          },
+          "content": "CTA Background Button",
+          "position": {
+            "x": 630,
+            "y": 1150
+          }
+        },
+        {
+          "size": {
+            "width": 350,
+            "height": 50
+          },
+          "type": "text",
+          "style": {
+            "color": "#FFFFFF",
+            "fontSize": 48,
+            "textAlign": "center",
+            "fontWeight": "extrabold"
+          },
+          "content": "VISIT NOW!",
+          "position": {
+            "x": 630,
+            "y": 1175
+          }
+        }
+      ],
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "templateId": "GaneshFoodShop_AnniversaryDiscount_Poster"
+    },
+    "thumbnailUrl": "/uploads/posters/b60f0ac4-d830-4e4f-b307-8fb8afec5139/715b1573-4490-4ab6-b31e-bda2f361d872_thumb.png",
+    "fileUrl": "/uploads/posters/b60f0ac4-d830-4e4f-b307-8fb8afec5139/715b1573-4490-4ab6-b31e-bda2f361d872_full.png"
+  },
+  {
+    "id": "f6c915a7-ce04-4bef-abed-a81c7ee8ac1f",
+    "userId": "b60f0ac4-d830-4e4f-b307-8fb8afec5139",
+    "title": "cloth shop Poster",
+    "prompt": null,
+    "templateId": null,
+    "imageUrl": null,
+    "posterData": null,
+    "status": "completed",
+    "createdAt": "2026-02-26T12:01:35.785Z",
+    "updatedAt": "2026-02-26T12:01:35.785Z",
+    "businessName": "cloth shop",
+    "offerTitle": "80% off sale",
+    "description": "holi sale",
+    "cta": "visit now",
+    "brandColor": "#FF0000",
+    "layoutJson": {
+      "colors": {
+        "text": "#1e293b",
+        "primary": "#FF0000",
+        "secondary": "#1e293b",
+        "background": "#f8fafc"
+      },
+      "elements": [
+        {
+          "size": {
+            "width": 880,
+            "height": 70
+          },
+          "type": "text",
+          "style": {
+            "color": "#FF0000",
+            "fontSize": 65,
+            "fontWeight": "bold"
+          },
+          "content": "HOLI SALE!",
+          "position": {
+            "x": 100,
+            "y": 150
+          }
+        },
+        {
+          "size": {
+            "width": 880,
+            "height": 100
+          },
+          "type": "text",
+          "style": {
+            "color": "#1e293b",
+            "fontSize": 90,
+            "fontWeight": "bold"
+          },
+          "content": "UP TO 80% OFF",
+          "position": {
+            "x": 100,
+            "y": 230
+          }
+        },
+        {
+          "size": {
+            "width": 880,
+            "height": 600
+          },
+          "type": "image",
+          "style": {
+            "prompt": "A vibrant, artistic photo of colorful Indian ethnic clothes (sarees, kurtas, dupattas) flowing gracefully. Subtle splashes of Gulal (Holi powder) in the background. Focus on rich textures, a festive and joyful atmosphere. High contrast, dynamic lighting, professional studio shot. Style is modern and elegant, capturing the spirit of Holi."
+          },
+          "content": "https://pollinations.ai/p/A%20vibrant%20artistic%20photo%20of%20colorful%20Indian%20ethnic%20clothes%20sarees%20kurtas%20dupattas%20flowing%20gracefully%20Subtle%20splashes%20of%20Gulal%20Holi%20powder%20in%20the%20background%20Focus%20on%20rich%20textures%20a%20festive%20and%20joyful%20atmosphere%20High%20contrast%20dynamic%20lighting%20professional%20studio%20shot%20Style%20is%20modern%20and%20elegant%20capturing%20the%20spirit%20of%20Holi?width=1024&height=1024&nologo=true&enhance=true",
+          "position": {
+            "x": 100,
+            "y": 380
+          }
+        },
+        {
+          "size": {
+            "width": 880,
+            "height": 50
+          },
+          "type": "text",
+          "style": {
+            "color": "#1e293b",
+            "fontSize": 30,
+            "fontWeight": "normal"
+          },
+          "content": "Exclusive Offer at Your Favorite Cloth Shop!",
+          "position": {
+            "x": 100,
+            "y": 1040
+          }
+        },
+        {
+          "size": {
+            "width": 400,
+            "height": 100
+          },
+          "type": "shape",
+          "style": {
+            "color": "#FF0000"
+          },
+          "position": {
+            "x": 580,
+            "y": 1120
+          }
+        },
+        {
+          "size": {
+            "width": 350,
+            "height": 50
+          },
+          "type": "text",
+          "style": {
+            "color": "#FFFFFF",
+            "fontSize": 40,
+            "fontWeight": "bold"
+          },
+          "content": "VISIT NOW",
+          "position": {
+            "x": 605,
+            "y": 1145
+          }
+        }
+      ],
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "templateId": "holi-cloth-sale-poster-v1"
+    },
+    "thumbnailUrl": "/uploads/posters/b60f0ac4-d830-4e4f-b307-8fb8afec5139/f6c915a7-ce04-4bef-abed-a81c7ee8ac1f_thumb.png",
+    "fileUrl": "/uploads/posters/b60f0ac4-d830-4e4f-b307-8fb8afec5139/f6c915a7-ce04-4bef-abed-a81c7ee8ac1f_full.png"
+  },
+  {
+    "id": "180adb9e-35ca-4244-a5fa-a6af7285950f",
+    "userId": "b60f0ac4-d830-4e4f-b307-8fb8afec5139",
+    "title": "zudio cloth shop Poster",
+    "prompt": null,
+    "templateId": null,
+    "imageUrl": null,
+    "posterData": null,
+    "status": "completed",
+    "createdAt": "2026-02-26T12:21:04.631Z",
+    "updatedAt": "2026-02-26T12:21:04.631Z",
+    "businessName": "zudio cloth shop",
+    "offerTitle": "Buy 1 get 1 Offer",
+    "description": "Diwali sale",
+    "cta": "shop now",
+    "brandColor": "#FF0000",
+    "layoutJson": {
+      "colors": {
+        "text": "#1e293b",
+        "primary": "#FF0000",
+        "secondary": "#1e293b",
+        "background": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "size": {
+            "width": 880,
+            "height": 72
+          },
+          "type": "text",
+          "style": {
+            "color": "#1e293b",
+            "fontSize": 60,
+            "fontWeight": "bold",
+            "lineHeight": 1.2
+          },
+          "content": "ZUDIO CLOTH SHOP",
+          "position": {
+            "x": 100,
+            "y": 100
+          }
+        },
+        {
+          "size": {
+            "width": 880,
+            "height": 58
+          },
+          "type": "text",
+          "style": {
+            "color": "#1e293b",
+            "fontSize": 48,
+            "fontWeight": "bold",
+            "lineHeight": 1.2
+          },
+          "content": "DIWALI SALE",
+          "position": {
+            "x": 100,
+            "y": 192
+          }
+        },
+        {
+          "size": {
+            "width": 880,
+            "height": 96
+          },
+          "type": "text",
+          "style": {
+            "color": "#FF0000",
+            "fontSize": 80,
+            "fontWeight": "bold",
+            "lineHeight": 1.2
+          },
+          "content": "BUY 1 GET 1 OFFER",
+          "position": {
+            "x": 100,
+            "y": 280
+          }
+        },
+        {
+          "size": {
+            "width": 880,
+            "height": 600
+          },
+          "type": "image",
+          "style": {
+            "prompt": "A vibrant and joyful scene inside a modern Zudio clothing store during Diwali. Diverse group of young men and women happily shopping, holding shopping bags, surrounded by festive lights and contemporary clothing displays. Focus on fashionable, affordable clothing. The atmosphere is energetic and celebratory. Realistic, high-quality photography, bright lighting."
+          },
+          "content": "https://pollinations.ai/p/A%20vibrant%20and%20joyful%20scene%20inside%20a%20modern%20Zudio%20clothing%20store%20during%20Diwali%20Diverse%20group%20of%20young%20men%20and%20women%20happily%20shopping%20holding%20shopping%20bags%20surrounded%20by%20festive%20lights%20and%20contemporary%20clothing%20displays%20Focus%20on%20fashionable%20affordable%20clothing%20The%20atmosphere%20is%20energetic%20and%20celebratory%20Realistic%20highquality%20photography%20bright%20lighting?width=1024&height=1024&nologo=true&enhance=true",
+          "position": {
+            "x": 100,
+            "y": 406
+          }
+        },
+        {
+          "size": {
+            "width": 400,
+            "height": 100
+          },
+          "type": "shape",
+          "style": {
+            "color": "#FF0000"
+          },
+          "content": "",
+          "position": {
+            "x": 340,
+            "y": 1150
+          }
+        },
+        {
+          "size": {
+            "width": 380,
+            "height": 48
+          },
+          "type": "text",
+          "style": {
+            "color": "#FFFFFF",
+            "fontSize": 40,
+            "fontWeight": "bold",
+            "lineHeight": 1.2
+          },
+          "content": "SHOP NOW",
+          "position": {
+            "x": 350,
+            "y": 1176
+          }
+        }
+      ],
+      "dimensions": {
+        "width": 1080,
+        "height": 1350
+      },
+      "templateId": "zudio_diwali_sale_poster"
+    },
+    "thumbnailUrl": "/uploads/posters/b60f0ac4-d830-4e4f-b307-8fb8afec5139/180adb9e-35ca-4244-a5fa-a6af7285950f_thumb.png",
+    "fileUrl": "/uploads/posters/b60f0ac4-d830-4e4f-b307-8fb8afec5139/180adb9e-35ca-4244-a5fa-a6af7285950f_full.png"
+  }
+]
